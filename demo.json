@@ -1,0 +1,13 @@
+[
+  {"id":"a0","unit":"A","kind":"open","effective":"2026-01-02","observed":"2026-01-02","state":null},
+  {"id":"b0","unit":"B","kind":"open","effective":"2026-01-03","observed":"2026-02-10","state":null},
+  {"id":"c0","unit":"C","kind":"open","effective":"2026-02-01","observed":"2026-02-01","state":null},
+  {"id":"d0","unit":"D","kind":"open","effective":"2026-02-05","observed":"2026-02-05","state":null},
+  {"id":"a1","unit":"A","kind":"snapshot","effective":"2026-01-31","observed":"2026-01-31","state":"clear"},
+  {"id":"a2","unit":"A","kind":"snapshot","effective":"2026-01-31","observed":"2026-02-09","state":"due"},
+  {"id":"b1","unit":"B","kind":"snapshot","effective":"2026-01-31","observed":"2026-02-11","state":"clear"},
+  {"id":"a3","unit":"A","kind":"snapshot","effective":"2026-02-28","observed":"2026-02-28","state":"clear"},
+  {"id":"b2","unit":"B","kind":"snapshot","effective":"2026-02-28","observed":"2026-03-04","state":"due"},
+  {"id":"c1","unit":"C","kind":"snapshot","effective":"2026-02-28","observed":"2026-02-28","state":"due"},
+  {"id":"c1","unit":"C","kind":"snapshot","effective":"2026-02-28","observed":"2026-02-28","state":"due"}
+]

@@ -1,0 +1,36 @@
+{
+  "period_end": "2026-02-28",
+  "known_as_of": "2026-03-04",
+  "cohorts": [
+    {
+      "cohort": "2026-01",
+      "eligible": 2,
+      "observed": 2,
+      "missing": 0,
+      "due": 1,
+      "clear": 1,
+      "coverage": 1.0,
+      "due_share_observed": 0.5
+    },
+    {
+      "cohort": "2026-02",
+      "eligible": 2,
+      "observed": 1,
+      "missing": 1,
+      "due": 1,
+      "clear": 0,
+      "coverage": 0.5,
+      "due_share_observed": 1.0
+    }
+  ],
+  "total": {
+    "cohort": "ALL",
+    "eligible": 4,
+    "observed": 3,
+    "missing": 1,
+    "due": 2,
+    "clear": 1,
+    "coverage": 0.75,
+    "due_share_observed": 0.6666666666666666
+  }
+}
